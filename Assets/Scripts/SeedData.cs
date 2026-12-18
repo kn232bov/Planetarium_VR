@@ -113,7 +113,7 @@ public static class SeedData
             Key = "supernova", SortOrder = 15, Name = "Supernova", Type = "Stellar event",
             Description = "The explosion of a massive star at the end of its life. It can briefly outshine a whole galaxy and spreads heavy elements through space.",
             Diameter = "-", Mass = "-", Distance = "-", OrbitalPeriod = "-", RotationPeriod = "-", Temperature = "-",
-            DisplayMode = "Hologram", InitialScale = 1.2f, AppearDuration = 1.6f },
+            DisplayMode = "Hologram", InitialScale = 15f, AppearDuration = 3f },
 
         new CelestialObject {
             Key = "galaxy", SortOrder = 16, Name = "Galaxy", Type = "Galaxy",
@@ -121,13 +121,13 @@ public static class SeedData
             Diameter = "~100,000 light-years (Milky Way)", Mass = "-",
             Distance = "Sun is ~26,000 light-years from the centre",
             OrbitalPeriod = "~230 million years (Sun's orbit)", RotationPeriod = "-", Temperature = "-",
-            DisplayMode = "Hologram", InitialScale = 1.3f, AppearDuration = 1.6f },
+            DisplayMode = "Hologram", InitialScale = 2f, AppearDuration = 1.6f },
 
         new CelestialObject {
-            Key = "andromeda_collision", SortOrder = 17, Name = "Milky Way - Andromeda collision", Type = "Galaxy event",
+            Key = "andromeda_collision", SortOrder = 17, Name = "Galaxy collision", Type = "Galaxy event",
             Description = "In about 4-5 billion years the Milky Way and the Andromeda galaxy are expected to merge.",
             Diameter = "~100,000 light-years (each)", Mass = "-", Distance = "2.5 million light-years",
             OrbitalPeriod = "-", RotationPeriod = "-", Temperature = "-",
-            DisplayMode = "Immersive", InitialScale = 1f, AppearDuration = 3f },
+            DisplayMode = "Hologram", InitialScale = 3f, AppearDuration = 3f },
     };
 }

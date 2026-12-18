@@ -14,7 +14,6 @@ public class StandController : MonoBehaviour
     public float minScale = 0.3f, maxScale = 2.5f;
     public float hologramSize = 1f;
     public InfoPanel infoPanel;
-    public ImmersiveController immersive;
     public GameObject buttonPrefab;
     public Transform buttonsParent;
 
@@ -59,13 +58,6 @@ public class StandController : MonoBehaviour
         busy = true;
         var data = DatabaseService.Instance.Get(key);
         if (data == null) { Debug.LogWarning("Not in database: " + key); busy = false; yield break; }
-
-        if (data.DisplayMode == "Immersive")
-        {
-            if (immersive != null) immersive.Enter(key);
-            busy = false;
-            yield break;
-        }
 
         var entry = System.Array.Find(entries, e => e.key == key);
         if (entry == null || entry.prefab == null)

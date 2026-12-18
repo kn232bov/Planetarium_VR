@@ -1,0 +1,11 @@
+Model Information:
+* title:	Galaxy Collision 2 - Milky Way x Andromeda
+* source:	https://sketchfab.com/3d-models/galaxy-collision-2-milky-way-x-andromeda-872d3e071360443b902b38d7ee311e8d
+* author:	ADITYA 3D (https://sketchfab.com/aditya299792)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Galaxy Collision 2 - Milky Way x Andromeda" (https://sketchfab.com/3d-models/galaxy-collision-2-milky-way-x-andromeda-872d3e071360443b902b38d7ee311e8d) by ADITYA 3D (https://sketchfab.com/aditya299792) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
