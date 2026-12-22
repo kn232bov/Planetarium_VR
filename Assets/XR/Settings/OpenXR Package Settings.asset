@@ -298,6 +298,28 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &-5615613912509908361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da746e6f4638096449a22172ac0c204d, type: 3}
+  m_Name: MockAdditiveFeature Standalone
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAdditiveFeature
+  m_enabled: 0
+  nameUi: Mock Meta Controller
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.partner.additive
+  openxrExtensionStrings: 
+  company: MockUnity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &-4704014590819690380
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -605,6 +627,28 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &-1072738409561628032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19db6adf5be3433989f34a1788172b2c, type: 3}
+  m_Name: MockInteractionFeature Android
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockInteractionFeature
+  m_enabled: 0
+  nameUi: Mock Interaction Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.mockinteraction
+  openxrExtensionStrings: 
+  company: Unity
+  priority: -2147483648
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &-965517275107974660
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -714,6 +758,28 @@ MonoBehaviour:
   openxrExtensionStrings: XR_EXT_hand_interaction
   company: Unity
   priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+--- !u!114 &-107766958711129936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19db6adf5be3433989f34a1788172b2c, type: 3}
+  m_Name: MockInteractionFeature Standalone
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockInteractionFeature
+  m_enabled: 0
+  nameUi: Mock Interaction Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.mockinteraction
+  openxrExtensionStrings: 
+  company: Unity
+  priority: -2147483648
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
@@ -915,6 +981,28 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   m_UseRightHandedNDC: 0
+--- !u!114 &2494773374526447786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da746e6f4638096449a22172ac0c204d, type: 3}
+  m_Name: MockAdditiveFeature Android
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAdditiveFeature
+  m_enabled: 0
+  nameUi: Mock Meta Controller
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.partner.additive
+  openxrExtensionStrings: 
+  company: MockUnity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &2584532800500995464
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1384,12 +1472,14 @@ MonoBehaviour:
   - {fileID: -448654393592550947}
   - {fileID: -9113633799723803911}
   - {fileID: -571184668063547241}
+  - {fileID: 2494773374526447786}
   - {fileID: -7926592908228923040}
   - {fileID: -4310186324032405927}
   - {fileID: 7934925623372278997}
   - {fileID: 7526139657371563395}
   - {fileID: 7629766151247715167}
   - {fileID: -7987020262458941373}
+  - {fileID: -1072738409561628032}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 1
@@ -1446,12 +1536,14 @@ MonoBehaviour:
   - {fileID: 6469471128647225751}
   - {fileID: 3421347425332893115}
   - {fileID: 5177593607290931030}
+  - {fileID: -5615613912509908361}
   - {fileID: 4371372603018958215}
   - {fileID: -2430973907822205442}
   - {fileID: 4598198646673113273}
   - {fileID: 4792440198789782598}
   - {fileID: -5876187998782782055}
   - {fileID: -9112473034421229657}
+  - {fileID: -107766958711129936}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
